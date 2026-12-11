@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local inputs and generated outputs
+/data/metr_la/
+/results/
+*.npy
+*.npz
+*.pt
+*.pth
+*.csv
+*.png
+*.pdf
+*.log
